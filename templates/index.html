@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Voyara AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- Navigation -->
+        <nav class="navbar">
+
+            <div class="logo">
+                Voyara AI
+            </div>
+
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">Destinations</a>
+                <a href="#">Gallery</a>
+                <a href="#">Travel Packages</a>
+            </div>
+
+        </nav>
+
+
+        <!-- Hero Section -->
+        <main class="hero">
+
+            <div class="hero-content">
+
+                <p class="small-title">
+                    ✦ AI POWERED TRAVEL PLANNER
+                </p>
+
+                <h1>
+                    Where Your<br>
+                    Journey Begins
+                </h1>
+
+                <p class="hero-text">
+                    Plan unforgettable journeys with your personal
+                    AI travel companion.
+                </p>
+
+            </div>
+
+
+            <!-- Chatbot -->
+            <div class="chatbot">
+
+                <div class="chat-header">
+                    <div>
+                        <span class="ai-icon">✦</span>
+                        <strong>Voyara AI</strong>
+                    </div>
+
+                    <span class="status">
+                        ● Online
+                    </span>
+                </div>
+
+
+                <div id="chat-box" class="chat-box">
+
+                    <div class="message ai-message">
+                        <strong>Voyara AI</strong>
+
+                        <p>
+                            Hello! 👋 Where do you want to travel?
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- Input -->
+                <div class="chat-input-area">
+
+                    <input
+                        type="text"
+                        id="user-input"
+                        placeholder="Ask about your trip..."
+                        autocomplete="off"
+                    >
+
+                    <button id="send-btn">
+                        Send
+                    </button>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
